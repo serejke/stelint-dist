@@ -1,0 +1,13 @@
+{
+  "name": "stelint",
+  "version": "0.9.0",
+  "description": "Start stelint in a project, design its layered dictionaries, correct its prose with subagents that use those dictionaries, write commit messages that stelint checks, and make the ASD-STE100 word list from its PDF",
+  "author": {
+    "name": "serejke",
+    "url": "https://github.com/serejke"
+  },
+  "homepage": "https://github.com/serejke/stelint-dist",
+  "repository": "https://github.com/serejke/stelint-dist",
+  "license": "MIT OR Apache-2.0",
+  "keywords": ["linter", "documentation", "simplified-technical-english", "ste", "comments"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "stelint",
+  "owner": {
+    "name": "serejke",
+    "url": "https://github.com/serejke"
+  },
+  "description": "stelint: the linter for code comments and Markdown in Simplified Technical English",
+  "plugins": [
+    {
+      "name": "stelint",
+      "source": "./plugin",
+      "description": "Start stelint in a project, and make the ASD-STE100 word list from its PDF",
+      "category": "documentation"
+    }
+  ]
+}
