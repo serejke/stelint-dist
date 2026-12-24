@@ -30,12 +30,17 @@ file of the project, get the approval of the person.
 ## Stanza
 
 stelint gives each word its part of speech with Stanza, a part-of-speech
-model of English. `stelint model update` installs Stanza in
+model. `stelint model update` installs Stanza in
 `~/.stelint/stanza/` with `uv`. The first installation downloads
 approximately 1 GB.
 
-5. If the folder `~/.stelint/stanza/` is on the computer, go to "The
-   ASD-STE100 word list".
+The prose of a project can be in English or in Russian. Read some comments
+and documents of the project to find its language. For Russian prose, add
+`--language ru` to `stelint model update` and to `stelint init`.
+
+5. If the file `~/.stelint/stanza/versions.json` is on the computer, go to
+   "The ASD-STE100 word list". For Russian prose, that file is
+   `versions-ru.json`.
 6. If `uv --version` fails, tell the person to install `uv` from
    <https://docs.astral.sh/uv/>.
 7. Get the approval of the person, then run `stelint model update`. A check
@@ -45,7 +50,8 @@ approximately 1 GB.
 ## The ASD-STE100 word list
 
 The word list of ASD-STE100 gives the approved words of STE. The rule
-`vocabulary` of stelint reads it.
+`vocabulary` of stelint reads it. For Russian prose, go to "The project
+files": stelint supplies the approved words of Russian.
 
 8. If the file `~/.stelint/words/asd-ste100-issue9.toml` is on the computer,
    go to "The project files".
